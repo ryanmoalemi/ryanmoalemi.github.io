@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -56,34 +56,54 @@
   <link rel="alternate" type="application/atom+xml" title="Ryan Moalemi | Blog" href="https://ryanmoalemi.blog/feed.xml">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap">
+    <div class="shell masthead">
       <a class="brand" href="/">Ryan Moalemi</a>
+      <nav aria-label="Primary">
+        <a href="/blog/">Writing</a>
+        <a href="/about.html">About</a>
+      </nav>
     </div>
   </header>
-  <main class="wrap">
-    <section class="panel">
-      <span class="eyebrow">Blog</span>
-      <h1>Writing</h1>
-      <p class="lede">Latest posts and updates.</p>
-      <ul class="post-list">
-        <li>
-          <a class="post-card" href="/blog/jewish-or-jewish-part-2-grandmommy.html">
-            <strong>What Grandmommy Remembered</strong>
-            <span>Jewish or Jew-ish? · Part 2 of 3</span>
-            <time datetime="2026-11-06">November 6, 2026</time>
-          </a>
-        </li>
-        <li>
-          <a class="post-card" href="/blog/jewish-or-jewish-part-1.html">
-            <strong>The Family Story I Finally Decided to Investigate</strong>
-            <span>Jewish or Jew-ish? · Part 1 of 3</span>
-            <time datetime="2026-09-17">September 17, 2026</time>
-          </a>
-        </li>
-        </ul>
+  <main id="main" class="shell">
+    <article class="cover">
+      <div class="cover-copy">
+        <p class="kicker">Jewish or Jew-ish? <span class="part">Part 2 of 3</span></p>
+        <h1 class="cover-title">What Grandmommy <em>Remembered</em></h1>
+        <p class="cover-deck">I had been focused on whether the family story was true. Grandmommy had always known it was true.</p>
+        <div class="cover-action">
+          <a class="read-link" href="/blog/jewish-or-jewish-part-2-grandmommy.html">Read Part 2 <span aria-hidden="true">→</span></a>
+          <time datetime="2026-11-06">November 6, 2026</time>
+        </div>
+      </div>
+      <figure class="cover-figure">
+        <div class="print-mat">
+          <img src="/blog/images/part2-grandmommy.jpg" width="1542" height="2048" alt="Grandmommy laughing with her hand to her forehead during my visit." fetchpriority="high">
+        </div>
+        <figcaption>Grandmommy during my visit. <span>Photo supplied by Ryan Moalemi.</span></figcaption>
+      </figure>
+    </article>
+    <section class="previous" aria-labelledby="earlier">
+      <h2 id="earlier" class="section-label">Earlier in the series</h2>
+      <ul class="entries">
+      <li class="entry">
+        <div class="entry-details">
+          <p class="kicker">Jewish or Jew-ish? <span class="part">Part 1 of 3</span></p>
+          <h2><a href="/blog/jewish-or-jewish-part-1.html">The Family Story I Finally Decided to Investigate</a></h2>
+          <p class="entry-deck">A visit to a Rancho Santa Fe synagogue sent me looking for one woman in my family tree.</p>
+        </div>
+        <time class="entry-date" datetime="2026-09-17">September 17, 2026</time>
+        <span class="entry-arrow" aria-hidden="true">→</span>
+      </li>
+      </ul>
     </section>
   </main>
-  <footer class="site-footer"><div class="wrap">© 2026 Ryan Moalemi</div></footer>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>© 2026 Ryan Moalemi</span>
+      <a href="/feed.xml">Atom feed</a>
+    </div>
+  </footer>
 </body>
 </html>
